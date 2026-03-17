@@ -1,6 +1,6 @@
 # Meu Projeto Git
-Projeto introdutório para praticar
-versionamento com Git.
+Projeto simples para demonstrar o uso básico
+do Git.
 ## Arquivos
 - README.md
 - index.html
